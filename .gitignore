@@ -1,0 +1,5 @@
+# large/binary bundles and secrets
+*.tar
+*.tgz
+*.zip
+*.7z
